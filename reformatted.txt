@@ -1,0 +1,13 @@
+
+
+Name: Birgitta Möhring
+Email: birgitta.moehring@web.de
+Phone Number: +49 40 6918197, +49 176 496 14 208
+Education: October 1984 - May 1990: University of Hamburg: Major in Mathematics, Minor in Informatics; Diploma with Grade: Good
+Skills: Software Development, C# Development, Blazor Webassembly, SAP ABAP, Java Development, JavaScript, REST API, Database Modeling and Optimization, Analytical Thinking, Perseverance, Reliability, Teamwork
+Experience: October 2016 - Present: Datagroup Operate IT: Senior Developer: Individual software: Concept and Development with Web Frontend, Webassembly, Web Services/REST API, Modeling/SQL; Adjustment of Standard Solutions to Customer Needs (Microsoft Identity Manager); October 2011 - October 2016: HanseCom GmbH: SAP ABAP Developer: ABAP Development of Industry Solution PT under SAP R/3 with Focus on Material Management, Finance and Interfaces to Pre-System; Maintenance and Support of Individual Software in Java and C++; January 1996 - October 2011: Hansecom GmbH: System Analyst Telematics Systems: Individual Software: Concept, Development and Support of Runtime Environment: Administration Environment for Preparing and Distributing Business Data to Downstream Systems in Java; Real-Time System for Connection Security in Public Transportation (C++) with Corresponding Database Modeling; July 1990 - January 1996: HanseCom GmbH: Mathematician: Development of Individual Software for Customers in C and Fortran from Specification to Application Support; Data Modeling/Normalization in SQL
+City: Hamburg
+Birthyear: 1965
+Salary: Not Mentioned
+Languages: German (Native), English (Fluent), Spanish (Basic)
+Training: Not Mentioned
